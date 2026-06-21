@@ -1,0 +1,634 @@
+/* =========================
+   CFTG FOOTBALL CLUB WEBSITE
+   Premium Responsive Design
+========================= */
+
+:root{
+    --primary:#dae4ec;
+    --secondary:#14213d;
+    --gold:#f0ede9;
+    --white:#ffffff;
+    --text:#dfe6e9;
+    --card:#033079;
+    --shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+body.light-mode{
+    --primary:#f5f5f5;
+    --secondary:#ffffff;
+    --gold:#fca311;
+    --white:#111;
+    --text:#333;
+    --card:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:var(--primary);
+    overflow-x:hidden;
+    transition:.2s;
+}
+
+/* ====================
+LOADER
+==================== */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.football-loader{
+    width:70px;
+    height:70px;
+    border:5px solid var(--gold);
+    border-top:5px solid white;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+/* ====================
+HEADER
+==================== */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h2{
+    color:white;
+}
+
+.logo-box{
+    width:55px;
+    height:55px;
+    background:var(--gold);
+    color:#000;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+.actions{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+#themeToggle{
+    background:var(--gold);
+    border:none;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.menu-btn{
+    display:none;
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+}
+
+/* ====================
+HERO
+==================== */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+    url("image/b.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero-logo{
+    width:120px;
+    height:120px;
+    background:var(--gold);
+    margin:auto;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:black;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    color:white;
+}
+
+.hero h2{
+    color:var(--gold);
+    margin:15px 0;
+}
+
+.hero p{
+    font-size:1.1rem;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:14px 35px;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+    border:2px solid white;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.gold{
+    background:var(--gold);
+    color:black;
+    border:none;
+}
+
+/* ====================
+SECTIONS
+==================== */
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:2.5rem;
+    color:var(--gold);
+}
+
+/* ====================
+ABOUT
+==================== */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ====================
+STATS
+==================== */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stat{
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+}
+
+.stat h2{
+    color:var(--gold);
+    font-size:3rem;
+}
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      background:
+   
+}
+ 
+.card :hover {
+transform: translateY(-5px);
+
+}
+
+.card img{
+    width:100%;
+    height:300px;
+ 
+    
+}
+
+.card h3{
+    padding-top:15px;
+}
+ 
+
+.card p{
+    padding-bottom:20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.news-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.news-card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+/* ====================
+FIXTURES
+==================== */
+
+.fixture-card{
+    background:var(--card);
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+}
+
+#countdown{
+    margin-top:20px;
+    color:var(--gold);
+    font-size:2rem;
+    font-weight:bold;
+}
+
+/* ====================
+NEWS
+==================== */
+
+.news-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.news-card{
+    background:var(--card);
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.news-card:hover{
+    transform:translateY(-8px);
+}
+
+.news-image{
+    height:220px;
+    background:#2d4059;
+}
+
+/* ====================
+GALLERY
+==================== */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery-item{
+    height:250px;
+    background:#2d4059;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.gallery-item:hover{
+    transform:scale(1.05);
+}
+
+/* ====================
+STAFF
+==================== */
+
+.staff-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.staff-card{
+    background:var(--card);
+    text-align:center;
+    padding:25px;
+    border-radius:15px;
+}
+
+.staff-img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:#34495e;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+/* ====================
+SPONSORS
+==================== */
+
+.sponsors{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.sponsor{
+    background:var(--card);
+    height:120px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:15px;
+}
+
+/* ====================
+CONTACT
+==================== */
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:var(--card);
+    color:var(--text);
+}
+
+.contact-form textarea{
+    height:180px;
+    resize:none;
+}
+
+/* ====================
+FOOTER
+==================== */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+}
+
+/* ====================
+BACK TO TOP
+==================== */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:var(--gold);
+    cursor:pointer;
+    display:none;
+}
+
+/* ====================
+ANIMATIONS
+==================== */
+
+.reveal{
+    opacity:0;
+    transform:translateY(60px);
+    transition:1s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* ====================
+RESPONSIVE
+==================== */
+
+@media(max-width:992px){
+
+    .nav-links{
+        position:fixed;
+        top:80px;
+        right:-100%;
+        width:280px;
+        height:100vh;
+        background:#0f172a;
+        flex-direction:column;
+        padding:40px;
+        transition:.4s;
+    }
+
+    .nav-links.active{
+        right:0;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+}
+
+@media(max-width:768px){
+
+    section{
+        padding:80px 5%;
+    }
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+    .hero h2{
+        font-size:1.2rem;
+    }
+
+    .section-title h2{
+        font-size:2rem;
+    }
+
+    #countdown{
+        font-size:1.5rem;
+    }
+}
+
+@media(max-width:480px){
+
+    .hero-logo{
+        width:90px;
+        height:90px;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .btn{
+        width:100%;
+    }
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+.logo span{
+    font-size:24px;
+    font-weight:bold;
+    color:white;
+}
